@@ -328,15 +328,16 @@
     </div>
     <div class="field">
       <label for="f-phone">Phone</label>
-      <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
     </div>
     <div class="field">
       <label for="f-age">Athlete's age</label>
-      <input id="f-age" name="athlete_age" type="number" min="1">
+      <input id="f-age" name="athlete_age" type="number" min="1" required>
     </div>
     <div class="field">
       <label for="f-program">Interested in</label>
-      <select id="f-program" name="program">
+      <select id="f-program" name="program" required>
+        <option value="" selected disabled></option>
         <optgroup label="In-person training">
           <option value="skills">Basketball Skills</option>
           <option value="vert">Vert Training</option>
@@ -352,7 +353,7 @@
     </div>
     <div class="field field--wide">
       <label for="f-format">Format</label>
-      <select id="f-format" name="format">
+      <select id="f-format" name="format" required>
         <option value="individual">Individual (one-on-one)</option>
         <option value="group">Group</option>
         <option value="online">Online program</option>
