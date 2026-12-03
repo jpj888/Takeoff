@@ -16,7 +16,7 @@
 <body>
 
 <header class="hero" id="top">
-  <img class="hero__img" src="img/court-hero.jpg" alt="Aerial view of a basketball court's centre circle in late-afternoon light">
+  <img class="hero__img" src="img/hoop-wall.jpg" alt="Basketball hoop on a concrete wall with a rack of TAKEOFF basketballs">
   <div class="hero__veil"></div>
   <div class="hero__fade"></div>
 
@@ -273,16 +273,26 @@
     </dl>
   </div>
 
-  <!-- Sign up at formspree.io (free tier), then paste your form ID below.
+  <!-- Submissions go to Formspree (form ID mvkrpodk).
        Links like index.html?program=vert&format=group#book pre-select the dropdowns. -->
-  <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Book a session">
+  <form class="form" action="https://formspree.io/f/mvkrpodk" method="POST" aria-label="Book a session">
+    <input type="hidden" name="_subject" value="New TAKEOFF enquiry">
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
     <div class="field">
-      <label for="f-name">Parent / guardian name</label>
-      <input id="f-name" name="parent_name" type="text" autocomplete="name" required>
+      <label for="f-pfirst">Parent / guardian first name</label>
+      <input id="f-pfirst" name="parent_first_name" type="text" autocomplete="given-name" required>
     </div>
     <div class="field">
-      <label for="f-athlete">Athlete's name</label>
-      <input id="f-athlete" name="athlete_name" type="text" required>
+      <label for="f-plast">Parent / guardian last name</label>
+      <input id="f-plast" name="parent_last_name" type="text" autocomplete="family-name" required>
+    </div>
+    <div class="field">
+      <label for="f-afirst">Athlete's first name</label>
+      <input id="f-afirst" name="athlete_first_name" type="text" required>
+    </div>
+    <div class="field">
+      <label for="f-alast">Athlete's last name</label>
+      <input id="f-alast" name="athlete_last_name" type="text" required>
     </div>
     <div class="field">
       <label for="f-email">Email</label>
@@ -294,7 +304,7 @@
     </div>
     <div class="field">
       <label for="f-age">Athlete's age</label>
-      <input id="f-age" name="athlete_age" type="number" min="4" max="19">
+      <input id="f-age" name="athlete_age" type="number" min="1">
     </div>
     <div class="field">
       <label for="f-program">Interested in</label>
