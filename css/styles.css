@@ -203,6 +203,8 @@ a{color:inherit}
   .hero__place{text-align:left}
 }
 @media (max-width:720px){
+  .nav-toggle{display:block;position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .nav-toggle:focus-visible+.nav-toggle-label{outline:2px solid var(--cyan);outline-offset:3px}
   .nav-toggle-label{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--sand);
     border-radius:8px;color:var(--sand);cursor:pointer}
   .menu{position:absolute;right:var(--pad);top:76px;flex-direction:column;align-items:stretch;gap:16px;
@@ -241,7 +243,9 @@ a{color:inherit}
 .service li{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
   padding:8px 12px;border:1px solid rgba(243,239,233,.35);border-radius:6px}
 .service .btn{margin-top:auto;align-self:flex-start}
-.service--online{border-top-color:var(--sand)}
+.service--online{--img:url(../img/online-flatlay.jpg);border-top-color:var(--sand)}
+.service--online::after{background:linear-gradient(90deg,rgba(11,11,11,.9) 0%,rgba(11,11,11,.72) 50%,rgba(11,11,11,.2) 100%),
+  linear-gradient(180deg,rgba(11,11,11,0) 55%,rgba(11,11,11,.7) 100%)}
 .service--online .service__num{color:var(--sand)}
 .service--online .btn{background:var(--sand);border-color:var(--sand);color:var(--jet)}
 

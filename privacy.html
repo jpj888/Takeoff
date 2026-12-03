@@ -18,11 +18,11 @@
 
   <nav class="nav wrap" aria-label="Main">
     <a href="index.html" aria-label="TAKEOFF Basketball AU — home"><img src="img/logo.png" alt="TAKEOFF Basketball AU" width="360" height="96"></a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
-    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" role="button" aria-label="Menu" aria-controls="site-menu" aria-expanded="false">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
       <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20"/></svg>
     </label>
-    <div class="menu">
+    <div class="menu" id="site-menu">
       <a href="in-person.html">In-person</a>
       <a href="online.html">Online</a>
       <a href="index.html#parents">Coaches</a>
@@ -47,11 +47,11 @@
     <h2>What we collect</h2>
     <p>We only collect what you give us through the enquiry form on this website:</p>
     <ul>
-      <li>Parent or guardian name, email address and phone number (phone is optional)</li>
+      <li>Your name, email address and phone number (phone is optional)</li>
       <li>Athlete's name and age</li>
       <li>The program and format you're interested in, and any goals or questions you choose to write</li>
     </ul>
-    <p>Enquiries must be submitted by a parent or guardian. If you are under 18, please ask a parent or guardian to contact us on your behalf.</p>
+    <p>Anyone can send an enquiry. If the athlete is under 18, please make sure a parent or guardian knows about the enquiry and agrees to their details being shared with us.</p>
     <p>We don't use analytics or advertising trackers, and this website doesn't set cookies. We don't take payments through this website.</p>
 
     <h2>How we use it</h2>
@@ -104,6 +104,8 @@
           <a href="index.html#parents">Parents</a>
           <a href="index.html#book">Contact</a>
           <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms of service</a>
+          <a href="refund-policy.html">Refund policy</a>
         </div>
         <div>
           <b>Follow</b>
