@@ -16,3 +16,13 @@ document.querySelectorAll('.menu a').forEach(function (link) {
     if (select.querySelector('option[value="' + CSS.escape(value) + '"]')) select.value = value;
   });
 })();
+
+// Live character counter for the enquiry message
+(function () {
+  var box = document.getElementById('f-msg');
+  var count = document.getElementById('f-msg-count');
+  if (!box || !count) return;
+  function update() { count.textContent = box.value.length + ' / ' + box.maxLength; }
+  box.addEventListener('input', update);
+  update();
+})();

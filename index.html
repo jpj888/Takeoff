@@ -332,7 +332,8 @@
     </div>
     <div class="field field--wide">
       <label for="f-msg">Goals or questions</label>
-      <textarea id="f-msg" name="message" rows="4"></textarea>
+      <textarea id="f-msg" name="message" rows="4" maxlength="1000"></textarea>
+      <p class="form__count" id="f-msg-count" aria-live="polite">0 / 1000</p>
     </div>
     <div class="form__actions">
       <p class="form__note">We'll reply within two business days.</p>
