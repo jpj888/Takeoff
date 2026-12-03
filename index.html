@@ -16,7 +16,7 @@
 <body>
 
 <header class="hero" id="top">
-  <img class="hero__img" src="img/hoop-wall.jpg" alt="Basketball hoop on a concrete wall with a rack of TAKEOFF basketballs">
+  <img class="hero__img" src="img/hero-gym.jpg" alt="Dark indoor basketball court with a hoop on a concrete wall and the TAKEOFF emblem in ivory" style="object-position:55% center">
   <div class="hero__veil"></div>
   <div class="hero__fade"></div>
 
@@ -190,7 +190,7 @@
     <div class="checks">
       <div>
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#007C87" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Working With Children Check</strong> — <span>[WWCC NUMBER]</span></p>
+        <p><strong>Working With Children Check</strong> — <span>valid NSW check, number available on request</span></p>
       </div>
       <div>
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#007C87" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
@@ -212,15 +212,37 @@
   </div>
 
   <div class="coach" id="coaches">
-    <div class="coach__photo" role="img" aria-label="Coach photo coming soon">
-      <img src="img/icon.png" alt="">
-      <span>[Coach photo]</span>
+    <div class="coach__photo">
+      <img src="img/coach-jake.jpg" alt="Jake, head coach at TAKEOFF Basketball AU" width="800" height="1200">
     </div>
     <div class="coach__bio">
       <p class="card__sub">Head coach</p>
       <h3>Jake</h3>
-      <p class="lede" style="font-size:16px">[Short bio — your playing background, coaching experience and why you started TAKEOFF.]</p>
+      <p class="lede" style="font-size:16px">Jake is the Head Coach and Co-Founder of TAKEOFF Basketball AU, with overseas coaching experience at Fastbreak and Proform and rep basketball experience for the Sydney Comets. He is President of the Sydney University Basketball Club, has a 42-inch vertical jump, and holds a valid Working With Children Check.</p>
     </div>
+  </div>
+</section>
+
+<section class="section light wrap" id="gallery" aria-label="Photo gallery">
+  <div class="carousel" id="carousel">
+    <div class="carousel__stage">
+      <figure class="slide is-active">
+        <img src="img/gallery-3.jpg" alt="Jake driving the ball up court in a university game" style="object-position:center 30%"><figcaption>Photo: Karen Watson</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="img/gallery-1.jpg" alt="Jake rising to block a shot at the rim" style="object-position:center 22%" loading="lazy">
+      </figure>
+      <figure class="slide">
+        <img src="img/gallery-4.jpg" alt="Jake protecting the ball while driving past a defender" style="object-position:center 40%" loading="lazy"><figcaption>Photo: Karen Watson</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="img/gallery-2.jpg" alt="Jake looking up court during a game" style="object-position:center 36%" loading="lazy">
+      </figure>
+      <figure class="slide">
+        <img src="img/gallery-5.jpg" alt="Jake driving baseline with the ball" style="object-position:center 40%" loading="lazy"><figcaption>Photo: Karen Watson</figcaption>
+      </figure>
+    </div>
+    <div class="carousel__dots" id="carousel-dots" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -269,7 +291,7 @@
     <dl class="facts" style="margin:0">
       <div><dt>Where</dt><dd style="margin:0">In person: Sydney, NSW — Inner West and Eastern Suburbs. Online: anywhere.</dd></div>
       <div><dt>When</dt><dd style="margin:0">[DAYS &amp; TIMES]</dd></div>
-      <div><dt>Contact</dt><dd style="margin:0">training@takeoffbasketballau.com · +61 0493021395</dd></div>
+      <div><dt>Contact</dt><dd style="margin:0">training@takeoffbasketballau.com<br>+61 493 021 395</dd></div>
     </dl>
   </div>
 
@@ -335,8 +357,13 @@
       <textarea id="f-msg" name="message" rows="4" maxlength="1000"></textarea>
       <p class="form__count" id="f-msg-count" aria-live="polite">0 / 1000</p>
     </div>
+    <div class="field field--wide field--check">
+      <label class="check" for="f-consent">
+        <input id="f-consent" name="consent" type="checkbox" value="yes" required>
+        <span>I'm the parent or guardian, and I agree to my details and my child's being used to reply to this enquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</span>
+      </label>
+    </div>
     <div class="form__actions">
-      <p class="form__note">We'll reply within two business days.</p>
       <button class="btn btn--cyan" type="submit">Send enquiry
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
       </button>
@@ -363,6 +390,7 @@
           <a href="index.html#coaches">Coaches</a>
           <a href="index.html#parents">Parents</a>
           <a href="index.html#book">Contact</a>
+          <a href="privacy.html">Privacy policy</a>
         </div>
         <div>
           <b>Follow</b>
